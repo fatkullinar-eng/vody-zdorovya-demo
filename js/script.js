@@ -386,7 +386,7 @@ function updateStartButtons() {
 
   if (state.solved.length === 8) label = 'Перейти к заявке';
   else if (state.solved.length > 0) label = 'Продолжить игру · ' + state.solved.length + ' из 8';
-  else if (Object.keys(state.answers).length > 0) label = 'Продолжить игру';
+  else if (state.current || Object.keys(state.answers).length > 0) label = 'Продолжить игру';
 
   if (heroStart) heroStart.textContent = label;
   $$('[data-start]').forEach(btn => { btn.textContent = label; });
@@ -1501,21 +1501,7 @@ function init() {
   updateStartButtons();
   updateHead();
 
-  // Восстановление после перезагрузки
-  if (state.current) {
-    const district = DISTRICTS.find(d => d.id === state.current);
-    const progress = district ? Number(state.progress[district.id]) || 0 : 0;
-    if (district && !state.solved.includes(district.id) && progress < 3) {
-      startDistrict(district.id);
-      return;
-    }
-  }
-
-  if (state.solved.length > 0) {
-    showScreen('map');
-    return;
-  }
-
+  // Продолжение сохранённой игры — только по нажатию кнопки на главной.
   showScreen('hero');
 }
 
