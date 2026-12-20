@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Соберите карту России — Воды Здоровья</title>
 <meta name="description" content="Промо-акция «Воды Здоровья»: ответьте на 24 вопроса о воде, соберите карту из 8 федеральных округов и получите шанс на годовой запас воды.">
-<meta name="theme-color" content="#071A24">
+<meta name="theme-color" content="#021321">
 
 <!-- Демо не должно попадать в поиск. Убрать перед публикацией реальной акции. -->
 <meta name="robots" content="noindex, nofollow">
@@ -29,7 +29,7 @@
 <!-- Шрифты Google. Если интернета нет — подставятся системные. -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,500;1,600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
 
 <link rel="stylesheet" href="css/styles.css">
 <script>document.documentElement.classList.add('js');</script>
@@ -49,138 +49,69 @@
     <span class="logo__tag">демо</span>
   </a>
 
-  <div class="head-progress" id="head-progress" aria-label="Собрано округов">
+  <div class="head-progress" id="head-progress" aria-label="Открыто округов">
     <span id="head-count">0</span><span class="head-progress__sep">/</span><span>8</span>
   </div>
 
   <nav class="head-nav">
-    <a href="rules.html">Правила</a>
-    <button class="head-reset" type="button" id="reset-demo" title="Сбросить прогресс демонстрации">Сбросить</button>
+    <a class="home-only" href="#how">Как играть</a>
+    <a href="rules.html">Правила акции</a>
+    <span class="home-only">18+</span>
+    <button class="head-reset" type="button" id="reset-demo" title="Начать игру заново">Начать заново</button>
   </nav>
 </header>
 
 <main id="main">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="water-fill" x2="0" y2="1"><stop stop-color="#68eff0"/><stop offset="1" stop-color="#209dac"/></linearGradient></defs></svg>
 
 <!-- ================= ПЕРВЫЙ ЭКРАН ================= -->
 <section class="screen screen--hero is-active" data-screen="hero" id="screen-hero">
 
   <div class="hero">
+    <img class="hero__image" src="assets/hero.webp" alt="Вода «Стэлмас Si» и «Стэлмас Mg» на фоне карты России из воды" width="1671" height="941" fetchpriority="high">
     <div class="hero__text">
-      <p class="eyebrow">Промо-акция · Воды Здоровья</p>
-      <h1 class="hero__title" tabindex="-1">
-        Соберите карту<br>
-        <em>России</em> —<br>
-        получите год воды
-      </h1>
-      <p class="hero__lead">
-        24 вопроса о нашей воде. 8 федеральных округов. Соберите всю карту —
-        и участвуйте в розыгрыше годового запаса воды для дома.
-      </p>
-      <div class="hero__actions">
-        <button class="btn btn--primary btn--lg" type="button" id="hero-start">Начать собирать</button>
-        <a class="btn btn--ghost btn--lg" href="#how">Как это работает</a>
-      </div>
-      <dl class="hero__stats">
-        <div><dt>24</dt><dd>вопроса о воде</dd></div>
-        <div><dt>8</dt><dd>округов на карте</dd></div>
-        <div><dt>30</dt><dd>первых — без розыгрыша</dd></div>
-      </dl>
-      <p class="fineprint">
-        18+. Сроки акции: __.__.2026 — __.__.2026. Организатор: ООО «______».
-        <a href="rules.html">Правила акции</a>
-      </p>
-    </div>
-
-    <div class="hero__visual" aria-hidden="true">
-      <div class="bottle">
-        <svg viewBox="0 0 260 520" class="bottle__svg">
-          <defs>
-            <linearGradient id="waterGrad" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#8DE7E9"/>
-              <stop offset=".55" stop-color="#3FA6AC"/>
-              <stop offset="1" stop-color="#1E6168"/>
-            </linearGradient>
-            <clipPath id="bottleClip">
-              <path d="M108 24h44v28c0 18 8 26 20 34 26 14 38 40 38 80v268c0 30-20 48-50 48h-60c-30 0-50-18-50-48V166c0-40 12-66 38-80 12-8 20-16 20-34V24Z"/>
-            </clipPath>
-          </defs>
-
-          <g clip-path="url(#bottleClip)">
-            <rect x="0" y="0" width="260" height="520" fill="rgba(168,222,214,.05)"/>
-            <rect class="bottle__water" x="0" y="168" width="260" height="360" fill="url(#waterGrad)"/>
-            <path class="bottle__wave" d="M0 176c30-10 55 10 85 0s55 10 85 0 55 10 90 0v30H0Z" fill="rgba(234,243,241,.28)"/>
-            <circle class="bubble bubble--1" cx="92" cy="360" r="4"/>
-            <circle class="bubble bubble--2" cx="150" cy="410" r="6"/>
-            <circle class="bubble bubble--3" cx="118" cy="300" r="3"/>
-            <circle class="bubble bubble--4" cx="168" cy="340" r="5"/>
-          </g>
-
-          <path class="bottle__outline" d="M108 24h44v28c0 18 8 26 20 34 26 14 38 40 38 80v268c0 30-20 48-50 48h-60c-30 0-50-18-50-48V166c0-40 12-66 38-80 12-8 20-16 20-34V24Z" fill="none"/>
-          <rect class="bottle__cap" x="104" y="4" width="52" height="22" rx="5"/>
-        </svg>
-      </div>
-
-      <div class="float-card float-card--prize">
-        <span class="float-card__label">Главный приз</span>
-        <strong>Годовой запас воды</strong>
-        <span>Для дома или офиса</span>
-      </div>
-      <div class="float-card float-card--first">
-        <span class="float-card__num">30</span>
-        <span>человек, которые соберут карту первыми, получают приз без розыгрыша</span>
-      </div>
+      <h1 class="hero__title" tabindex="-1">Соберите<br>карту <em>России</em></h1>
+      <p>Откройте все округа и подайте заявку на розыгрыш годового запаса воды.</p>
+      <button class="btn btn--primary btn--lg" type="button" id="hero-start">Начать игру</button>
+      <small class="hero-meta">24 вопроса · 8 округов · Участие бесплатное</small>
+      <small class="hero-demo">Демоверсия. Розыгрыш не проводится.</small>
     </div>
   </div>
 
-  <!-- ---------- КАК ЭТО РАБОТАЕТ ---------- -->
   <section class="steps" id="how">
-    <div class="steps__head">
-      <p class="eyebrow">Как это работает</p>
-      <h2 class="h2">Четыре шага до карты</h2>
-    </div>
+    <h2 class="h2">Как играть</h2>
     <ol class="steps__list">
-      <li class="step">
-        <span class="step__num">01</span>
-        <h3>Отвечайте</h3>
-        <p>24 коротких вопроса о компании и продукции «Вод Здоровья». Все ответы есть в открытых источниках бренда.</p>
-      </li>
-      <li class="step">
-        <span class="step__num">02</span>
-        <h3>Открывайте округа</h3>
-        <p>Каждые три верных ответа открывают один федеральный округ на виртуальной карте.</p>
-      </li>
-      <li class="step">
-        <span class="step__num">03</span>
-        <h3>Собирайте карту</h3>
-        <p>Не хватает округа? Отправьте другу ссылку: он ответит на один вопрос, и округ засчитается вам.</p>
-      </li>
-      <li class="step">
-        <span class="step__num">04</span>
-        <h3>Получайте приз</h3>
-        <p>Все 8 округов — участие в розыгрыше годового запаса воды. Первые 30 собравших получают его без розыгрыша.</p>
-      </li>
+      <li><span>01</span><h3>Отвечайте на вопросы</h3><p>Выберите один из трёх ответов. После двух ошибок дадим подсказку.</p></li>
+      <li><span>02</span><h3>Открывайте округа</h3><p>Три верных ответа открывают один округ.</p></li>
+      <li><span>03</span><h3>Приглашайте друзей</h3><p>Друг может открыть вам округ одним верным ответом.</p></li>
+      <li><span>04</span><h3>Подайте заявку</h3><p>Когда откроете все 8 округов, заполните форму.</p></li>
     </ol>
+    <aside class="steps__prize">
+      <strong aria-hidden="true">30</strong>
+      <div>
+        <h3>Годовой запас воды</h3>
+        <p>Первые 30 участников, которые соберут карту и подадут заявку, получат приз без розыгрыша. Среди остальных пройдёт розыгрыш.</p>
+        <small>В демоверсии призы не выдаются. <a href="rules.html">Правила акции</a></small>
+      </div>
+    </aside>
   </section>
 
-  <!-- ---------- ФАКТЫ О БРЕНДЕ ---------- -->
   <section class="brand-strip">
-    <div class="brand-strip__intro">
-      <p class="eyebrow">Воды Здоровья · с 2001 года</p>
-      <h2 class="h2">Вода, которую<br>не нужно улучшать</h2>
-      <p>Собственный завод, скважина глубиной более 100 метров и природный состав без сложных систем очистки.</p>
+    <img src="assets/drop.webp" width="1100" height="733" loading="lazy" alt="">
+    <div>
+      <h2 class="h2">Воды Здоровья</h2>
+      <p>Доставляем воду домой и в офис с 2001 года.</p>
+      <dl class="brand-facts">
+        <div><dt>100+ м</dt><dd>глубина скважины</dd></div>
+        <div><dt>50+</dt><dd>регионов присутствия</dd></div>
+        <div><dt>2 млн+</dt><dd>бутылок в месяц</dd></div>
+      </dl>
     </div>
-    <dl class="brand-facts">
-      <div><dt>100+</dt><dd>метров глубина скважины</dd></div>
-      <div><dt>50+</dt><dd>регионов присутствия</dd></div>
-      <div><dt>2 млн</dt><dd>бутылок в месяц</dd></div>
-      <div><dt>2014</dt><dd>год открытия завода</dd></div>
-    </dl>
   </section>
 
   <section class="hero-cta">
-    <h2 class="h2">Начните с первого округа</h2>
-    <p>24 вопроса — это примерно пять минут. Прогресс сохраняется в браузере.</p>
-    <button class="btn btn--primary btn--lg" type="button" data-start>Начать собирать</button>
+    <h2 class="h2">Откройте первый округ</h2><p>Три верных ответа, и первый округ ваш.</p>
+    <button class="btn btn--primary btn--lg" type="button" data-start>Начать игру</button>
   </section>
 
   <footer class="footer">
@@ -199,7 +130,7 @@
       </nav>
     </div>
     <p class="footer__note">
-      Демонстрационный макет. Не является офертой и правилами реальной акции.
+      18+ · Демоверсия. Розыгрыш не проводится.
       Телефон бренда: 8 800 100 15 15.
     </p>
   </footer>
@@ -214,7 +145,7 @@
     </div>
 
     <div class="quiz__bar" aria-hidden="true"><span id="quiz-bar"></span></div>
-    <p class="quiz__global"><span id="quiz-global">Открыто округов: 0 из 8</span><span id="quiz-answers">Верных ответов: 0 из 24</span></p>
+    <p class="quiz__global"><span id="quiz-global">Открыто 0 из 8 округов</span><span id="quiz-answers">0 из 24 правильных ответов</span></p>
 
     <div class="quiz__card" id="quiz-card">
       <h2 class="quiz__question" id="quiz-question" tabindex="-1">Вопрос</h2>
@@ -223,12 +154,12 @@
       <div class="quiz__feedback" id="quiz-feedback" role="status" aria-live="polite" hidden></div>
 
       <div class="quiz__actions" id="quiz-actions" hidden>
-        <button class="btn btn--primary" type="button" id="quiz-next">Дальше</button>
+        <button class="btn btn--primary" type="button" id="quiz-next">Следующий вопрос →</button>
       </div>
     </div>
 
     <div class="quiz__foot">
-      <button class="link-btn" type="button" data-go="map">К карте</button>
+      <button class="link-btn" type="button" data-go="map">Моя карта</button>
       <span>Три верных ответа открывают округ</span>
     </div>
   </div>
@@ -241,106 +172,88 @@
     <div class="map-panel">
       <div class="map-panel__head">
         <div>
-          <p class="eyebrow">Ваша карта</p>
-          <h1 class="h2" tabindex="-1">Собрано <span id="map-count">0</span> из 8 округов</h1>
+          <p class="eyebrow">Моя карта</p>
+          <h1 class="h2" tabindex="-1"><span id="map-verb">Открыто</span> <span id="map-count">0</span> из 8 округов</h1>
         </div>
         <div class="map-progress" id="map-progress" aria-hidden="true"></div>
       </div>
 
       <div class="map-wrap">
         <div class="map" id="map-hub">
-          <svg viewBox="0 0 1000 560" role="group" aria-label="Карта федеральных округов России">
-            <g class="map__grid" aria-hidden="true">
-              <path d="M0 120h1000M0 240h1000M0 360h1000M0 480h1000"/>
-              <path d="M160 0v560M320 0v560M480 0v560M640 0v560M800 0v560M960 0v560"/>
-            </g>
-
-            <g class="map__contours" aria-hidden="true">
-              <path d="M120 210c90-60 180-90 280-80s180 70 260 60 150-60 230-40"/>
-              <path d="M90 330c120-50 210-40 300 0s190 80 300 40 170-60 220-30"/>
-              <path d="M210 120c60 40 110 90 140 160"/>
-              <path d="M690 130c40 60 60 120 50 200"/>
-            </g>
-
-            <!-- Общий силуэт страны: соединяет кусочки в одну карту -->
-            <path class="map__land" aria-hidden="true"
-              d="M58 196 L88 92 L196 52 L322 52 L440 54 L498 72 L528 108 L564 172 L624 162 L704 142 L768 132 L824 158 L872 132 L932 128 L982 164 L998 228 L988 290 L968 342 L948 382 L922 412 L892 432 L862 412 L848 372 L828 330 L788 366 L738 378 L692 358 L664 340 L618 368 L568 368 L514 372 L468 392 L422 386 L396 354 L362 382 L358 428 L328 460 L280 470 L238 450 L208 414 L190 372 L198 332 L188 304 L172 264 L156 268 L116 256 L76 258 Z"/>
-
+          <svg viewBox="0 0 1000 480" role="group" aria-label="Схематичная карта федеральных округов России">
             <path class="map__district" data-district="szfo" tabindex="0" role="button" aria-label="Северо-Западный округ"
-              d="M76 258 L58 196 L62 140 L88 92 L132 68 L196 52 L262 62 L322 52 L382 66 L440 54 L498 72 L528 108 L520 150 L486 186 L440 210 L392 232 L342 246 L292 256 L242 262 L196 252 L156 268 L116 256 Z"/>
+              d="M80 212L64 179 78 163 66 137 82 110 75 82 95 69 143 84 162 106 140 116 111 103 130 127 171 135 183 119 196 129 202 108 231 115 253 96 266 115 289 111 304 135 292 160 311 182 294 211 263 224 238 208 216 218 188 208 162 211 134 196 110 216Z M234 85L216 60 226 38 257 21 242 45 235 62 248 81Z M32 195L50 189 54 201 36 207Z"/>
             <path class="map__district" data-district="cfo" tabindex="0" role="button" aria-label="Центральный округ"
-              d="M176 238 L232 226 L292 220 L352 228 L398 258 L406 312 L378 350 L330 372 L272 368 L220 342 L188 304 L172 264 Z"/>
+              d="M80 212L110 216 134 196 162 211 177 242 163 263 177 282 145 298 123 280 100 284 79 265 87 243 71 230Z"/>
             <path class="map__district" data-district="yfo" tabindex="0" role="button" aria-label="Южный округ"
-              d="M198 332 L244 314 L292 322 L338 344 L362 382 L358 428 L328 460 L280 470 L238 450 L208 414 L190 372 Z"/>
+              d="M100 284L123 280 145 298 177 282 190 311 173 330 189 356 155 366 134 353 111 367 95 352 72 359 47 342 26 349 14 330 45 324 58 302 78 311Z"/>
             <path class="map__district" data-district="skfo" tabindex="0" role="button" aria-label="Северо-Кавказский округ"
-              d="M336 378 L356 342 L396 346 L422 378 L418 416 L386 438 L350 428 L334 402 Z"/>
+              d="M95 352L111 367 134 353 155 366 189 356 195 382 184 400 198 422 165 416 130 403 99 393 81 373Z"/>
             <path class="map__district" data-district="pfo" tabindex="0" role="button" aria-label="Приволжский округ"
-              d="M388 238 L444 212 L500 206 L536 232 L552 284 L546 336 L514 372 L468 392 L422 386 L396 354 L386 302 Z"/>
+              d="M162 211L188 208 216 218 238 208 263 224 294 211 305 240 284 267 299 288 287 318 264 313 246 337 212 322 203 338 173 330 190 311 177 282 163 263 177 242Z"/>
             <path class="map__district" data-district="ufo" tabindex="0" role="button" aria-label="Уральский округ"
-              d="M508 202 L564 172 L624 162 L670 188 L690 238 L690 294 L664 340 L618 368 L568 368 L546 336 L552 284 L536 232 Z"/>
+              d="M304 135L326 100 339 81 354 121 341 143 366 132 353 89 370 71 392 111 406 102 413 136 436 151 428 184 448 211 426 238 439 275 403 295 386 321 356 311 345 334 318 317 287 318 299 288 284 267 305 240 294 211 311 182 292 160Z"/>
             <path class="map__district" data-district="sfo" tabindex="0" role="button" aria-label="Сибирский округ"
-              d="M644 178 L704 142 L768 132 L824 158 L850 214 L854 274 L828 330 L788 366 L738 378 L692 358 L688 300 L690 238 Z"/>
+              d="M406 102L431 91 438 74 478 53 509 61 526 40 548 57 536 72 569 83 568 100 599 111 581 151 597 183 570 203 584 238 555 262 564 301 596 311 611 349 591 382 549 374 514 400 479 385 460 402 432 387 419 357 383 342 386 321 403 295 439 275 426 238 448 211 428 184 436 151 413 136Z M482 34L501 13 516 21 505 38Z"/>
             <path class="map__district" data-district="dfo" tabindex="0" role="button" aria-label="Дальневосточный округ"
-              d="M812 162 L872 132 L932 128 L982 164 L998 228 L988 290 L968 342 L948 382 L922 412 L892 432 L862 412 L848 372 L852 320 L854 274 L850 214 Z"/>
-            <path class="map__district map__district--small" data-district="szfo" tabindex="0" role="button" aria-label="Калининградская область"
-              d="M30 268 L52 258 L72 266 L74 284 L54 294 L32 286 Z"/>
+              d="M599 111L627 92 643 117 687 102 696 119 735 111 746 130 775 112 807 111 828 96 863 103 885 79 913 75 927 51 949 61 970 43 989 64 975 80 992 103 952 98 935 119 954 136 932 150 905 144 879 177 890 195 875 222 876 246 853 281 839 254 853 217 866 192 830 193 812 219 783 223 765 244 733 247 712 270 726 295 760 284 784 310 771 345 747 374 736 414 706 454 685 452 692 412 676 377 647 370 625 385 591 382 611 349 596 311 564 301 555 262 584 238 570 203 597 183 581 151Z M778 325L789 344 781 367 785 391 771 382 768 354Z M711 84L722 68 743 80 728 94Z M756 82L775 71 782 88 763 94Z"/>
+            
           </svg>
 
           <div class="map__labels" aria-hidden="true">
-            <span class="map__label" data-label="szfo" style="left:29%;top:27%">Северо-Запад</span>
-            <span class="map__label" data-label="cfo" style="left:28.5%;top:52.5%">Центр</span>
-            <span class="map__label" data-label="yfo" style="left:27.5%;top:70.5%">Юг</span>
-            <span class="map__label" data-label="skfo" style="left:38%;top:70%">Кавказ</span>
-            <span class="map__label" data-label="pfo" style="left:47%;top:52.5%">Поволжье</span>
-            <span class="map__label" data-label="ufo" style="left:60%;top:47.5%">Урал</span>
-            <span class="map__label" data-label="sfo" style="left:76%;top:45%">Сибирь</span>
-            <span class="map__label" data-label="dfo" style="left:91.5%;top:47.5%">Дальний Восток</span>
+            <span class="map__label" data-label="szfo" style="left:20.2%;top:38.54%">Северо-Запад</span>
+            <span class="map__label" data-label="cfo" style="left:12.6%;top:52.29%">Центр</span>
+            <span class="map__label" data-label="yfo" style="left:10.7%;top:68.33%">Юг</span>
+            <span class="map__label" data-label="skfo" style="left:14.1%;top:80.83%">Кавказ</span>
+            <span class="map__label" data-label="pfo" style="left:23.9%;top:57.08%">Поволжье</span>
+            <span class="map__label" data-label="ufo" style="left:36.5%;top:45.83%">Урал</span>
+            <span class="map__label" data-label="sfo" style="left:51%;top:53.13%">Сибирь</span>
+            <span class="map__label" data-label="dfo" style="left:72.7%;top:43.75%">Дальний Восток</span>
           </div>
         </div>
       </div>
 
-      <p class="map-legend">Залитый округ — собран. Пунктир — ещё не открыт. Карта схематичная.</p>
+      <!-- Плашка «округ собран» -->
+      <div class="district-toast" id="district-toast" role="status" aria-live="polite" hidden>
+        <div class="district-toast__mark">✓</div>
+        <div class="district-toast__text">
+          <p class="eyebrow">Округ открыт</p>
+          <h3 id="toast-title">Центральный округ</h3>
+          <p id="toast-text">Открыт 1 из 8 округов.</p>
+        </div>
+        <div class="district-toast__actions">
+          <button class="btn btn--primary btn--sm" type="button" id="toast-next">Следующий округ</button>
+          <button class="link-btn" type="button" id="toast-close">Закрыть</button>
+        </div>
+      </div>
+      <p class="map-legend">Бирюзовым отмечены открытые округа. Выберите следующий на карте.</p>
       <ul class="map-list" id="map-list" aria-label="Статус округов"></ul>
     </div>
 
     <aside class="map-side">
+      <div class="card missing-card">
+        <h2 class="card__title">Осталось открыть 8 округов</h2>
+        <p class="card__lead" id="missing-lead">Ответьте правильно на три вопроса или попросите друга помочь. Ему достаточно одного верного ответа.</p>
+        <div class="chips" id="missing-chips"></div>
+
+        <button class="btn btn--primary btn--wide" type="button" id="continue-quiz">Продолжить игру</button>
+        <button class="btn btn--ghost btn--wide" type="button" id="share-cta">Пригласить друга</button>
+      </div>
+
       <div class="card prize-card">
         <p class="eyebrow">Главный приз</p>
         <h2>Годовой запас воды</h2>
-        <p>Соберите все 8 округов — и участвуйте в розыгрыше. Первые 30 собравших получают приз без розыгрыша.</p>
-      </div>
-
-      <div class="card missing-card">
-        <h2 class="card__title">Не хватает <span id="missing-count">8</span></h2>
-        <p class="card__lead" id="missing-lead">Каждый округ открывается тремя верными ответами.</p>
-        <div class="chips" id="missing-chips"></div>
-
-        <button class="btn btn--primary btn--wide" type="button" id="share-cta">Позвать друга</button>
-        <button class="btn btn--ghost btn--wide" type="button" id="continue-quiz">Продолжить квиз</button>
+        <p>Для участия в розыгрыше нужна полная карта и заявка.</p>
       </div>
 
       <div class="card first-card">
-        <span class="first-card__num">30</span>
+        <span class="first-card__num" aria-hidden="true">30</span>
         <div>
-          <h2 class="card__title">Первые тридцать</h2>
-          <p>Столько участников получат годовой запас воды без розыгрыша. В демо-версии счётчик не ведётся.</p>
+          <h2 class="card__title">Без розыгрыша</h2>
+          <p>Для первых 30 участников с полной картой и заявкой. В демоверсии призов нет.</p>
         </div>
       </div>
     </aside>
-  </div>
-
-  <!-- Плашка «округ собран» -->
-  <div class="district-toast" id="district-toast" role="status" aria-live="polite" hidden>
-    <div class="district-toast__mark">✓</div>
-    <div class="district-toast__text">
-      <p class="eyebrow">Округ собран</p>
-      <h3 id="toast-title">Центральный округ</h3>
-      <p id="toast-text">На карте 1 из 8 округов.</p>
-    </div>
-    <div class="district-toast__actions">
-      <button class="btn btn--primary btn--sm" type="button" id="toast-next">Следующий округ</button>
-      <button class="link-btn" type="button" id="toast-close">Закрыть</button>
-    </div>
   </div>
 
   <!-- Окно шеринга -->
@@ -350,22 +263,20 @@
       <button class="sheet__close" type="button" aria-label="Закрыть" data-close-sheet>×</button>
 
       <p class="eyebrow">Помощь друга</p>
-      <h2 class="sheet__title" id="share-title">Один вопрос — и округ ваш</h2>
+      <h2 class="sheet__title" id="share-title">Какой округ открыть?</h2>
       <p class="sheet__lead">
-        Друг отвечает на один вопрос о воде. За это вам засчитывается недостающий округ,
-        а друг открывает свою карту.
-      </p>
+        Отправьте другу ссылку. Чтобы открыть округ, ему достаточно одного верного ответа.</p>
 
       <div class="share-pick">
-        <span class="share-pick__label">Какой округ попросить</span>
+        <span class="share-pick__label">Выберите округ</span>
         <div class="chips" id="share-districts"></div>
       </div>
 
       <label class="share-link">
-        <span>Персональная ссылка</span>
+        <span>Ваша ссылка</span>
         <div class="share-link__row">
           <input id="share-url" type="text" readonly>
-          <button class="btn btn--primary btn--sm" type="button" id="share-copy">Копировать</button>
+          <button class="btn btn--primary btn--sm" type="button" id="share-copy">Скопировать ссылку</button>
         </div>
       </label>
       <p class="share-status" id="share-status" role="status" aria-live="polite"></p>
@@ -379,8 +290,8 @@
       </div>
 
       <div class="share-demo">
-        <p>Демонстрация механики: откройте ссылку как друг на этом же устройстве.</p>
-        <button class="link-btn" type="button" id="share-demo-open">Посмотреть глазами друга</button>
+        <p>В демоверсии помощь работает только в этом браузере. Попробуйте ответить за друга.</p>
+        <button class="link-btn" type="button" id="share-demo-open">Попробовать за друга</button>
       </div>
     </div>
   </div>
@@ -399,25 +310,23 @@
     </a>
 
     <div class="friend__card" id="friend-main">
-      <p class="eyebrow">Вам передали эстафету</p>
-      <h1 class="h2">Друг собирает карту России</h1>
+      <p class="eyebrow">Вас пригласили в игру</p>
+      <h1 class="h2">Помогите другу собрать карту России</h1>
       <p class="friend__lead">
-        Ответьте на один вопрос о воде — и нужный округ засчитается другу.
-        Заодно откроете свою карту.
-      </p>
+        Ответьте правильно на один вопрос, чтобы открыть округ на карте друга. Затем сможете начать свою игру. В демоверсии помощь работает только в одном браузере.</p>
 
       <div class="friend__district">
-        <span>Нужен округ</span>
+        <span>Помогите открыть</span>
         <strong id="friend-district">Уральский</strong>
       </div>
 
       <div class="quiz__card quiz__card--friend">
-        <p class="quiz__counter" id="friend-counter">Вопрос для друга</p>
+        <p class="quiz__counter" id="friend-counter">Ваш вопрос</p>
         <h2 class="quiz__question" id="friend-question">Вопрос</h2>
         <div class="quiz__options" id="friend-options"></div>
         <div class="quiz__feedback" id="friend-feedback" role="status" aria-live="polite" hidden></div>
         <div class="quiz__actions" id="friend-actions" hidden>
-          <button class="btn btn--primary" type="button" id="friend-next">Помочь другу</button>
+          <button class="btn btn--primary" type="button" id="friend-next">Открыть округ другу</button>
         </div>
       </div>
     </div>
@@ -427,25 +336,23 @@
       <p class="eyebrow">Это ваша ссылка</p>
       <h1 class="h2">Передайте её другу</h1>
       <p>
-        Когда друг откроет ссылку и ответит на один вопрос, недостающий округ
-        засчитается вам автоматически. Себе по своей же ссылке округ не начисляется.
-      </p>
+        По своей ссылке открыть округ нельзя. Чтобы проверить, как работает приглашение, выберите «Попробовать за друга» в этом браузере.</p>
       <button class="btn btn--primary" type="button" data-go="map">К моей карте</button>
     </div>
 
     <div class="friend__done" id="friend-done" hidden>
       <div class="thanks__mark">✓</div>
       <p class="eyebrow">Готово</p>
-      <h1 class="h2">Округ засчитан другу</h1>
-      <p id="friend-done-text">Друг получил недостающий округ. Спасибо за помощь.</p>
+      <h1 class="h2">Вы помогли другу</h1>
+      <p id="friend-done-text">На карте друга появился ещё один округ. Теперь ваша очередь собрать Россию.</p>
       <div class="friend__done-actions">
-        <button class="btn btn--primary" type="button" id="friend-return" hidden>Вернуться к карте друга</button>
-        <button class="btn btn--ghost" type="button" id="friend-start">Начать свою карту</button>
+        <button class="btn btn--primary" type="button" id="friend-return" hidden>К карте друга</button>
+        <button class="btn btn--ghost" type="button" id="friend-start">Начать свою игру</button>
       </div>
     </div>
 
     <p class="fineprint fineprint--center">
-      18+. Демонстрационный макет акции «Воды Здоровья». <a href="rules.html">Правила</a>
+      18+. Демоверсия акции «Воды Здоровья». <a href="rules.html">Правила акции</a>
     </p>
   </div>
 </section>
@@ -454,15 +361,13 @@
 <section class="screen screen--final" data-screen="final" id="screen-final">
   <div class="final">
     <div class="final__head">
-      <p class="eyebrow">8 из 8 · карта собрана</p>
-      <h1 class="h2" tabindex="-1">У вас вся Россия</h1>
+      <p class="eyebrow">8 из 8 округов открыто</p>
+      <h1 class="h2" tabindex="-1">Вы собрали карту России</h1>
       <p class="final__lead">
-        Вы собрали все восемь округов и участвуете в розыгрыше годового запаса воды.
-        Осталось оставить контакты — в демо-версии они никуда не отправляются.
-      </p>
+        Заполните пробную заявку на розыгрыш годового запаса воды.</p>
       <div class="final__badges">
-        <span class="badge badge--gold">Первые 30</span>
-        <span class="badge">Номер участника <strong id="participant-number">—</strong></span>
+        <span class="badge badge--gold">Демоверсия</span>
+        <span class="badge">Игровой номер <strong id="participant-number">—</strong></span>
       </div>
     </div>
 
@@ -470,11 +375,9 @@
       <div class="final__map" id="final-map" aria-hidden="true"></div>
 
       <form class="form-card" id="final-form" novalidate>
-        <h2 class="form-card__title">Заявка на приз</h2>
+        <h2 class="form-card__title">Заявка на участие</h2>
         <p class="form-note">
-          Демо-форма. Данные не отправляются и не сохраняются. Не вводите настоящие
-          номер телефона и почту.
-        </p>
+          Введите вымышленное имя и любые пять цифр вместо телефона. Почту можно пропустить. Данные останутся на этой странице.</p>
 
         <label class="field">
           <span>Имя</span>
@@ -485,7 +388,7 @@
           <input id="field-phone" name="phone" type="tel" autocomplete="off" placeholder="Демо-номер">
         </label>
         <label class="field">
-          <span>E-mail <i>необязательно</i></span>
+          <span>Электронная почта <i>· необязательно</i></span>
           <input id="field-email" name="email" type="email" autocomplete="off" placeholder="demo@example.ru">
         </label>
 
@@ -500,7 +403,7 @@
 
         <p class="form-error" id="form-error" role="alert" hidden></p>
 
-        <button class="btn btn--primary btn--wide" type="submit">Отправить заявку</button>
+        <button class="btn btn--primary btn--wide" type="submit">Завершить игру</button>
       </form>
     </div>
   </div>
@@ -510,18 +413,18 @@
 <section class="screen screen--thanks" data-screen="thanks" id="screen-thanks">
   <div class="thanks">
     <div class="thanks__mark">✓</div>
-    <p class="eyebrow">Заявка принята</p>
-    <h1 class="h2" tabindex="-1">Спасибо, карта собрана</h1>
+    <p class="eyebrow">Игра завершена</p>
+    <h1 class="h2" tabindex="-1">Спасибо за участие</h1>
     <p class="thanks__lead">
-      Ваш номер участника — <strong id="thanks-number">—</strong>.
-      В демо-версии заявка никуда не отправляется, а номер существует только в этом браузере.
+      Ваш игровой номер — <strong id="thanks-number">—</strong>.
+      Он сохранится в этом браузере. В демоверсии розыгрыш не проводится.
     </p>
     <div class="thanks__actions">
       <button class="btn btn--primary" type="button" data-go="map">Вернуться к карте</button>
       <a class="btn btn--ghost" href="rules.html">Правила акции</a>
     </div>
     <p class="fineprint fineprint--center">
-      Демонстрационный макет. Не является офертой. <a href="privacy.html">Персональные данные</a>
+      Демоверсия. Не является офертой. <a href="privacy.html">Персональные данные</a>
     </p>
   </div>
 </section>

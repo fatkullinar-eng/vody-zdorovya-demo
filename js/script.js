@@ -1,5 +1,5 @@
 /* ============================================================
-   «Воды Здоровья» — промо «Собери карту России»
+   «Воды Здоровья» — промо «Соберите карту России»
    Демонстрационный макет. Чистый JavaScript, без библиотек.
 
    Как устроено:
@@ -32,22 +32,22 @@ const DISTRICTS = [
     short: 'Центр',
     questions: [
       {
-        text: 'В каком году компания «Воды Здоровья» начала доставлять воду на дом и в офис?',
+        text: 'С какого года «Воды Здоровья» доставляют воду домой и в офис?',
         options: ['1995', '2001', '2014'],
         correct: 1,
-        fact: 'Компания занимается доставкой воды на дом и в офис с 2001 года.'
+        fact: '«Воды Здоровья» доставляют воду домой и в офис с 2001 года.'
       },
       {
-        text: 'В каком году открылся собственный завод минеральных вод компании?',
+        text: 'Когда «Воды Здоровья» открыли свой завод?',
         options: ['2008', '2014', '2019'],
         correct: 1,
         fact: 'Завод минеральных вод «Воды Здоровья» открылся в 2014 году.'
       },
       {
-        text: 'Какие две марки выпускает собственный завод компании?',
-        options: ['«Биовита» и «Стэлмас»', '«Ессентуки» и «Боржоми»', '«SVETLA» и «Donat Mg»'],
+        text: 'Воду каких двух марок выпускают на заводе «Воды Здоровья»?',
+        options: ['«БиоВита» и «Стэлмас»', '«Ессентуки» и «Боржоми»', '«SVETLA» и «Donat Mg»'],
         correct: 0,
-        fact: 'Свой завод производит минеральную воду «Биовита» и питьевую воду «Стэлмас».'
+        fact: 'На собственном заводе компания выпускает воду двух марок — «БиоВита» и «Стэлмас».'
       }
     ]
   },
@@ -57,10 +57,10 @@ const DISTRICTS = [
     short: 'Северо-Запад',
     questions: [
       {
-        text: 'На какую глубину уходит скважина, из которой добывают воду?',
+        text: 'С какой глубины добывают воду?',
         options: ['Около 30 метров', 'Более 100 метров', 'Около 500 метров'],
         correct: 1,
-        fact: 'Скважина глубиной более 100 метров защищена от человеческого фактора.'
+        fact: 'Воду добывают с глубины более 100 метров.'
       },
       {
         text: 'Как компания сохраняет природный состав воды?',
@@ -69,10 +69,10 @@ const DISTRICTS = [
         fact: 'Компания не использует сложных систем очистки и сохраняет свойства природной воды.'
       },
       {
-        text: 'Сколько бутылок продукции продаётся примерно за месяц?',
+        text: 'Примерно сколько бутылок воды компания продаёт за месяц?',
         options: ['200 тысяч', '2 миллиона', '20 миллионов'],
         correct: 1,
-        fact: 'По данным компании, в месяц продаётся свыше 2 миллионов бутылок.'
+        fact: 'Каждый месяц компания продаёт более 2 миллионов бутылок воды.'
       }
     ]
   },
@@ -82,19 +82,19 @@ const DISTRICTS = [
     short: 'Юг',
     questions: [
       {
-        text: 'Из какой страны поставляется минеральная вода Sulinka?',
+        text: 'Откуда привозят минеральную воду Sulinka?',
         options: ['Словакия', 'Словения', 'Армения'],
         correct: 0,
-        fact: 'Минеральная вода Sulinka приезжает из Словакии.'
+        fact: 'Sulinka — минеральная вода из Словакии.'
       },
       {
-        text: 'Из какой страны поставляется минеральная вода SVETLA?',
+        text: 'Из какой страны вода SVETLA?',
         options: ['Словакия', 'Словения', 'Грузия'],
         correct: 1,
         fact: 'Минеральная вода SVETLA — из Словении.'
       },
       {
-        text: 'Из какой страны поставляется минеральная вода «БЖНИ»?',
+        text: 'Где добывают минеральную воду «БЖНИ»?',
         options: ['Армения', 'Азербайджан', 'Сербия'],
         correct: 0,
         fact: 'Минеральная вода «БЖНИ» приезжает из Армении.'
@@ -107,7 +107,7 @@ const DISTRICTS = [
     short: 'Кавказ',
     questions: [
       {
-        text: 'Какая вода из линейки относится к лечебной?',
+        text: 'Какая из этих минеральных вод относится к лечебным?',
         options: ['«Стэлмас Zn Se»', '«Donat Mg»', '«Стэлмас Кремнистая»'],
         correct: 1,
         fact: 'Donat Mg — минеральная лечебная вода из Словении.'
@@ -119,7 +119,7 @@ const DISTRICTS = [
         fact: '«Стэлмас Mg» — минеральная лечебно-столовая вода российского производства.'
       },
       {
-        text: 'Какая известная лечебная вода в каталоге производится в России?',
+        text: 'Какую из этих минеральных вод производят в России?',
         options: ['«Donat Mg»', '«Sulinka»', '«Ессентуки № 4»'],
         correct: 2,
         fact: '«Ессентуки № 4» — российская минеральная вода в каталоге компании.'
@@ -132,16 +132,16 @@ const DISTRICTS = [
     short: 'Поволжье',
     questions: [
       {
-        text: 'Какая категория воды есть в каталоге компании?',
+        text: 'Какую воду можно заказать в «Водах Здоровья»?',
         options: ['Ледниковая', 'Кислородная', 'Вулканическая'],
         correct: 1,
         fact: 'В каталоге есть кислородная, активная, детская, питьевая, минеральная и лечебная вода.'
       },
       {
-        text: 'Для кого в каталоге есть отдельная категория воды?',
-        options: ['Для домашних растений', 'Для автомобилей', 'Для детей'],
+        text: 'Для кого в каталоге есть отдельный раздел питьевой воды?',
+        options: ['Для спортсменов', 'Для путешественников', 'Для детей'],
         correct: 2,
-        fact: 'У компании есть отдельная категория детской воды.'
+        fact: 'В каталоге есть отдельный раздел с питьевой водой для детей.'
       },
       {
         text: 'Какая вода в каталоге называется «активной»?',
@@ -157,10 +157,10 @@ const DISTRICTS = [
     short: 'Урал',
     questions: [
       {
-        text: 'Какие два микроэлемента указаны в названии воды «Стэлмас Zn Se»?',
+        text: 'Что означают Zn и Se в названии воды «Стэлмас»?',
         options: ['Кальций и магний', 'Железо и медь', 'Цинк и селен'],
         correct: 2,
-        fact: 'Zn — цинк, Se — селен. Оба элемента вынесены в название воды.'
+        fact: 'Zn означает цинк, а Se — селен.'
       },
       {
         text: 'Как называется минеральная вода «Стэлмас» с кремнием?',
@@ -182,19 +182,19 @@ const DISTRICTS = [
     short: 'Сибирь',
     questions: [
       {
-        text: 'Какие объёмы бутылок есть в каталоге компании?',
+        text: 'В каких бутылках можно заказать воду?',
         options: ['Только 0,5 л', '0,33 л, 0,6 л и 1,5 л — все есть', 'Только 19 л'],
         correct: 1,
         fact: 'В каталоге встречаются бутылки 0,33, 0,5, 0,6, 1, 1,25, 1,5, 5 и 19 литров.'
       },
       {
-        text: 'Какая большая тара для кулера есть в каталоге?',
+        text: 'Какого объёма бутыли для кулера можно заказать?',
         options: ['10 и 25 литров', '5 и 19 литров', '3 и 7 литров'],
         correct: 1,
-        fact: 'Компания предлагает воду в таре 5 и 19 литров.'
+        fact: 'Воду можно заказать в бутылях по 5 и 19 литров.'
       },
       {
-        text: 'Что ещё, кроме воды, можно заказать в компании?',
+        text: 'Что можно заказать вместе с водой?',
         options: ['Только воду', 'Только стаканы', 'Кулеры и помпы'],
         correct: 2,
         fact: 'В каталоге есть кулеры и помпы для воды, а также косметика, соки и витамины.'
@@ -207,7 +207,7 @@ const DISTRICTS = [
     short: 'Дальний Восток',
     questions: [
       {
-        text: 'От какой суммы доставка днём бесплатная?',
+        text: 'На какую сумму нужно сделать заказ, чтобы днём воду доставили бесплатно?',
         options: ['От 1000 рублей', 'От 2500 рублей', 'От 5000 рублей'],
         correct: 1,
         fact: 'Дневная доставка бесплатна от 2500 рублей, вечерняя — от 3000 рублей.'
@@ -219,7 +219,7 @@ const DISTRICTS = [
         fact: 'Бесплатный номер компании — 8 800 100 15 15.'
       },
       {
-        text: 'В каком из этих городов компания доставляет воду?',
+        text: 'В какой из этих городов доставляют воду?',
         options: ['Тюмень', 'Иркутск', 'Владивосток'],
         correct: 0,
         fact: 'Среди городов доставки: Москва, Санкт-Петербург, Самара, Тольятти, Тюмень, Калининград.'
@@ -382,11 +382,11 @@ function updateHead() {
 
 function updateStartButtons() {
   const heroStart = $('#hero-start');
-  let label = 'Начать собирать';
+  let label = 'Начать игру';
 
-  if (state.solved.length === 8) label = 'Забрать приз';
-  else if (state.solved.length > 0) label = 'Продолжить — ' + state.solved.length + ' из 8';
-  else if (Object.keys(state.answers).length > 0) label = 'Продолжить квиз';
+  if (state.solved.length === 8) label = 'Перейти к заявке';
+  else if (state.solved.length > 0) label = 'Продолжить игру · ' + state.solved.length + ' из 8';
+  else if (Object.keys(state.answers).length > 0) label = 'Продолжить игру';
 
   if (heroStart) heroStart.textContent = label;
   $$('[data-start]').forEach(btn => { btn.textContent = label; });
@@ -472,7 +472,6 @@ function renderQuestion() {
   const optionsEl = $('#quiz-options');
   const feedback = $('#quiz-feedback');
   const actions = $('#quiz-actions');
-  const card = $('#quiz-card');
 
   if (districtLabel) districtLabel.textContent = district.name + ' округ';
   if (counter) counter.textContent = 'Вопрос ' + (index + 1) + ' из ' + district.questions.length;
@@ -484,7 +483,6 @@ function renderQuestion() {
   }
   if (feedback) { feedback.hidden = true; feedback.className = 'quiz__feedback'; feedback.innerHTML = ''; }
   if (actions) actions.hidden = true;
-  if (card) card.classList.remove('is-shaking');
 
   question.options.forEach((text, i) => {
     const button = document.createElement('button');
@@ -511,10 +509,10 @@ function renderQuestion() {
     optionEls.forEach(btn => { btn.disabled = true; });
     if (optionEls[question.correct]) optionEls[question.correct].classList.add('is-correct');
     showFeedback('ok', '<strong>Верно.</strong> ' + question.fact);
-    showNext(index === district.questions.length - 1 ? 'Получить округ' : 'Дальше');
+    showNext(index === district.questions.length - 1 ? 'Открыть округ' : 'Следующий вопрос →');
   } else if (attempts >= 2) {
     if (optionEls[question.correct]) optionEls[question.correct].classList.add('is-hint');
-    showFeedback('bad', 'Подсказка: ' + question.fact + ' Правильный вариант подсвечен.');
+    showFeedback('bad', 'Подсказка: ' + question.fact + ' Мы подсветили правильный ответ.');
   }
 
   updateQuizProgress(index, answered);
@@ -527,13 +525,13 @@ function updateQuizProgress(index, answered) {
 
   if (bar && district) {
     const filled = (index + (answered ? 1 : 0)) / district.questions.length;
-    bar.style.width = Math.round(filled * 100) + '%';
+    bar.style.setProperty('--progress', filled);
   }
 
   const global = $('#quiz-global');
   const answers = $('#quiz-answers');
-  if (global) global.textContent = 'Открыто округов: ' + state.solved.length + ' из 8';
-  if (answers) answers.textContent = 'Верных ответов: ' + count + ' из 24';
+  if (global) global.textContent = progressLabel(state.solved.length);
+  if (answers) answers.textContent = count + ' из 24 правильных ответов';
 }
 
 function showFeedback(type, html) {
@@ -562,7 +560,6 @@ function handleAnswer(index) {
   if (Object.prototype.hasOwnProperty.call(state.answers, key)) return;
 
   const buttons = optionEls;
-  const card = $('#quiz-card');
 
   if (index === question.correct) {
     state.answers[key] = index;
@@ -575,7 +572,7 @@ function handleAnswer(index) {
     if (buttons[index]) buttons[index].classList.add('is-correct');
 
     showFeedback('ok', '<strong>Верно.</strong> ' + question.fact);
-    showNext(qIndex === district.questions.length - 1 ? 'Получить округ' : 'Дальше');
+    showNext(qIndex === district.questions.length - 1 ? 'Открыть округ' : 'Следующий вопрос →');
     updateQuizProgress(qIndex, true);
     updateHead();
     return;
@@ -592,17 +589,12 @@ function handleAnswer(index) {
 
   if (attempts >= 2) {
     if (buttons[question.correct]) buttons[question.correct].classList.add('is-hint');
-    showFeedback('bad', 'Подсказка: ' + question.fact + ' Правильный вариант подсвечен.');
+    showFeedback('bad', 'Подсказка: ' + question.fact + ' Мы подсветили правильный ответ.');
   } else {
-    showFeedback('bad', 'Пока не то. Попробуйте другой вариант — подсказка появится после второй попытки.');
+    showFeedback('bad', 'Попробуйте ещё раз. После второй ошибки появится подсказка.');
   }
 
-  if (card) {
-    card.classList.remove('is-shaking');
-    void card.offsetWidth;
-    card.classList.add('is-shaking');
-    setTimeout(() => card.classList.remove('is-shaking'), 420);
-  }
+
 }
 
 function nextQuestion() {
@@ -652,6 +644,10 @@ function getMissing() {
   return DISTRICTS.filter(d => !state.solved.includes(d.id));
 }
 
+function progressLabel(count) {
+  return (count === 1 ? 'Открыт ' : 'Открыто ') + count + ' из 8 округов';
+}
+
 function renderMap() {
   const solved = state.solved;
 
@@ -665,8 +661,10 @@ function renderMap() {
   const mapCount = $('#map-count');
   if (mapCount) mapCount.textContent = String(solved.length);
 
-  const missingCount = $('#missing-count');
-  if (missingCount) missingCount.textContent = String(8 - solved.length);
+  $('#map-verb').textContent = solved.length === 1 ? 'Открыт' : 'Открыто';
+  $('.map-legend').textContent = solved.length === 8
+    ? 'Вы открыли все 8 округов.'
+    : 'Выберите округ на схеме. Бирюзовым отмечены открытые округа.';
 
   const headCount = $('#head-count');
   if (headCount) headCount.textContent = String(solved.length);
@@ -687,15 +685,22 @@ function renderMap() {
   if (list) {
     list.innerHTML = '';
     DISTRICTS.forEach(d => {
-      const item = document.createElement('li');
+      const row = document.createElement('li');
+      const item = document.createElement('button');
+      item.type = 'button';
+      item.addEventListener('click', () => {
+        if (state.solved.includes(d.id)) showToast(d.id, 'already');
+        else startDistrict(d.id);
+      });
       if (solved.includes(d.id)) item.classList.add('is-filled');
       const name = document.createElement('span');
       name.textContent = d.name;
       const status = document.createElement('span');
-      status.textContent = solved.includes(d.id) ? 'собран' : 'не открыт';
+      status.textContent = solved.includes(d.id) ? 'открыт' : 'не открыт';
       item.appendChild(name);
       item.appendChild(status);
-      list.appendChild(item);
+      row.appendChild(item);
+      list.appendChild(row);
     });
   }
 
@@ -721,16 +726,15 @@ function renderMap() {
   const cardTitle = $('.missing-card .card__title');
 
   if (missing.length === 0) {
-    if (lead) lead.textContent = 'Все восемь округов на карте. Заберите приз.';
+    if (lead) lead.textContent = 'Все 8 округов открыты. Заполните заявку.';
     if (shareCta) shareCta.hidden = true;
-    if (continueBtn) continueBtn.textContent = 'Забрать приз';
+    if (continueBtn) continueBtn.textContent = 'Перейти к заявке';
     if (cardTitle) cardTitle.textContent = 'Карта собрана';
   } else {
-    if (lead) lead.textContent = 'Каждый округ открывается тремя верными ответами. Или помощью друга — он ответит на один вопрос.';
+    if (lead) lead.textContent = 'Выберите округ и ответьте на три вопроса. Друг может открыть округ одним ответом.';
     if (shareCta) shareCta.hidden = false;
-    if (continueBtn) continueBtn.textContent = 'Продолжить квиз';
-    if (cardTitle) cardTitle.textContent = 'Не хватает ' + missing.length;
-    if (missingCount) missingCount.textContent = String(missing.length);
+    if (continueBtn) continueBtn.textContent = 'Продолжить игру';
+    if (cardTitle) cardTitle.textContent = 'Осталось открыть ' + missing.length + ' ' + (missing.length === 1 ? 'округ' : missing.length < 5 ? 'округа' : 'округов');
   }
 
   updateHead();
@@ -756,20 +760,20 @@ function showToast(districtId, kind) {
 
   const allDone = state.solved.length === 8;
 
-  if (eyebrow) eyebrow.textContent = allDone ? 'Карта собрана' : kind === 'already' ? 'Уже на карте' : 'Округ собран';
+  if (next) next.textContent = 'Следующий округ';
+  if (eyebrow) eyebrow.textContent = allDone ? 'Карта собрана' : kind === 'already' ? 'Уже на карте' : 'Округ открыт';
   if (title) title.textContent = district.name + ' округ';
   if (next) next.hidden = kind === 'already';
 
   if (allDone) {
-    if (text) text.textContent = 'Все восемь округов на месте. Осталось оставить заявку.';
-    if (next) next.textContent = 'Забрать приз';
+    if (text) text.textContent = 'Все 8 округов открыты. Заполните заявку.';
+    if (next) next.textContent = 'Перейти к заявке';
   } else if (kind === 'friend') {
-    if (text) text.textContent = 'Друг ответил на вопрос — округ засчитан вам. Собрано ' + state.solved.length + ' из 8.';
+    if (text) text.textContent = 'Друг помог открыть округ. ' + progressLabel(state.solved.length) + '.';
   } else if (kind === 'already') {
-    if (text) text.textContent = 'Этот округ уже собран. Можно выбрать другой.';
+    if (text) text.textContent = 'Вы уже открыли этот округ. Выберите другой.';
   } else {
-    if (text) text.textContent = 'Собрано ' + state.solved.length + ' из 8 округов.';
-    if (next) next.textContent = 'Следующий округ';
+    if (text) text.textContent = '';
   }
 
   toast.hidden = false;
@@ -801,8 +805,8 @@ function buildShareLink(districtId) {
 function shareText(districtId) {
   const district = DISTRICTS.find(d => d.id === districtId);
   if (!district) return 'Соберите карту России в акции «Воды Здоровья».';
-  return 'Я собираю карту России в акции «Воды Здоровья». Мне не хватает округа «' +
-    district.name + '» — ответь на один вопрос по ссылке, и он засчитается.';
+  return 'Поможешь мне собрать карту России? Хочу открыть ' + district.name +
+    ' округ. Ответь на один вопрос по ссылке. Это демоверсия, поэтому округ откроется только в моём браузере.';
 }
 
 function renderShareChips() {
@@ -986,7 +990,7 @@ function initFriend(ref, districtId, demo) {
   }
 
   const districtLabel = $('#friend-district');
-  if (districtLabel) districtLabel.textContent = district.name;
+  if (districtLabel) districtLabel.textContent = district.name + ' округ';
 
   const saved = readGuest();
   const alreadyDone = saved && saved.done === true &&
@@ -1041,7 +1045,7 @@ function renderFriendQuestion(district, ref, demo) {
           feedback.hidden = false;
         }
         if (actions) actions.hidden = false;
-        if (next) next.textContent = 'Помочь другу';
+        if (next) next.textContent = 'Открыть округ другу';
 
         writeInbox(ref, district.id);
         writeGuest({ ref: ref, district: district.id, demo: demo, done: true });
@@ -1056,12 +1060,12 @@ function renderFriendQuestion(district, ref, demo) {
         if (buttons[question.correct]) buttons[question.correct].classList.add('is-hint');
         if (feedback) {
           feedback.className = 'quiz__feedback is-bad';
-          feedback.innerHTML = 'Подсказка: ' + question.fact + ' Правильный вариант подсвечен.';
+          feedback.innerHTML = 'Подсказка: ' + question.fact + ' Мы подсветили правильный ответ.';
           feedback.hidden = false;
         }
       } else if (feedback) {
         feedback.className = 'quiz__feedback is-bad';
-        feedback.textContent = 'Пока не то. Попробуйте другой вариант.';
+        feedback.textContent = 'Попробуйте ещё раз. После второй ошибки появится подсказка.';
         feedback.hidden = false;
       }
     });
@@ -1084,8 +1088,9 @@ function showFriendDone(district, demo) {
   if (done) done.hidden = false;
 
   if (text) {
-    text.textContent = 'Округ «' + district.name + '» засчитан другу. ' +
-      'Спасибо за помощь — в демо-версии зачисление работает в пределах одного браузера.';
+    text.textContent = demo
+      ? 'На карте друга открыт ' + district.name + ' округ. Вернитесь к карте, чтобы продолжить игру.'
+      : 'Спасибо за ответ! В демоверсии округ открывается только в браузере друга. Теперь ваша очередь собрать Россию.';
   }
   if (returnBtn) returnBtn.hidden = !demo;
   if (startBtn) startBtn.hidden = demo;
@@ -1161,7 +1166,7 @@ function handleFormSubmit(event) {
     errors.push({ input: nameInput, message: 'Укажите имя — хотя бы два символа.' });
   }
   if (digits.length < 5) {
-    errors.push({ input: phoneInput, message: 'Введите демо-номер: минимум пять цифр.' });
+    errors.push({ input: phoneInput, message: 'Введите любые пять цифр вместо номера телефона.' });
   }
   if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
     errors.push({ input: emailInput, message: 'Проверьте адрес электронной почты.' });
@@ -1284,7 +1289,7 @@ function init() {
   const resetBtn = $('#reset-demo');
   if (resetBtn) {
     resetBtn.addEventListener('click', () => {
-      const ok = window.confirm('Сбросить весь прогресс демонстрации? Собранные округа и ответы будут удалены.');
+      const ok = window.confirm('Начать игру заново? Вы потеряете все ответы и открытые округа.');
       if (ok) {
         resetAll(true);
       }
